@@ -1,44 +1,26 @@
-<div align="center">
-  
-## 🏆 2026 교육공공데이터 AI활용 대회 장려상
-
+<div>
+🏆 2026 교육공공데이터 AI활용 대회 장려상
 </div>
 
 <p align="center">
 
 # 🏫 소규모 학교 위기 예측 및 시뮬레이션
 
-> 제8회 교육 공공데이터 AI활용 대회 장려상 출품작
-> https://www.2026edudataaicontest.com/
+[제8회 교육 공공데이터 AI 활용대회](https://www.2026edudataaicontest.com/) 출품작</br>
+> 🏅 [Open Badge 인증서 확인](https://wallet-kr.openbadge.net/credential/view/dfca3806-9482-868e-9f59-01a0471e04d5)
+
 
 데이터 전처리, 모델 학습 등 보다 상세한 과정은 [자료(PDF)](소규모학교위기예측및시뮬레이션.pdf)를 참고해 주세요.
 
-<br>
-
-
-
-
----
 ## 서비스 바로가기
-
-
 [![Live Demo](https://img.shields.io/badge/🔗-바로가기-E5E1F5?style=for-the-badge&labelColor=E5E1F5)](https://small-school-crisis-simulation.onrender.com)
 
-
-<br>
-
----
 ## 프로젝트 개요
 
 소규모 학교 위기는 단순한 학생 수 감소를 넘어 교육 여건 저하와 지역 소멸로 이어지는 복합 문제다. 기존 연구는 단일 지역·사례 중심의 사후 분석에 머물러 전국 단위 조기 예측과 대안 비교가 부재하다.
 
 이에 본 프로젝트는 전국 초·중학교 공공데이터를 기반으로 XGBoost 앙상블 AI 위기 예측 모델을 구축하고, OSRM 실도로거리 기반 통폐합·통합운영·유지 3가지 시나리오를 자동 비교하는 데이터 기반 의사결정 지원 대시보드를 제안한다.
 
-
-
-<br>
-
----
 ## 주요 기능
 
 - 전국 고위험·중위험 학교 분포 지도
@@ -48,16 +30,8 @@
 - OSRM 실제 도로거리 기반 통폐합·통합운영 후보 추천
 - Prophet 시계열 모델 기반 10년 후 학생수 예측
 
-<br>
-
----
-
 ## 사용자 흐름
-<img width="886" height="744" alt="image" src="https://github.com/user-attachments/assets/59f27c9a-4406-409e-b67d-857fe0c873bc" />
-
-<br>
-
----
+<img width="450" alt="image" src="https://github.com/user-attachments/assets/59f27c9a-4406-409e-b67d-857fe0c873bc" />
 
 ## 파이프라인
 
@@ -68,10 +42,6 @@
 5. 소규모 위험 학교 예측 및 분석
 6. 시나리오 시뮬레이션 (통폐합 / 통합운영 / 분교유지)  
 7. Dash 대시보드
-
-<br>
-
----
 
 ## 모델 성능
 
@@ -94,12 +64,10 @@
 | 샘플 가중치 | 없음 | 폐교 근접도 기반 차등 (1.0~1.5) |
 | 하이퍼파라미터 탐색 | 없음 | Optuna 100 trials |
 
-<br>
 
-### 성능 평가 비교
 > 동일한 Recall 수준에서 오탐(FP) 993개 → 60개, **93% 감소**
 
-<br>
+
 
 **Baseline**
 
@@ -117,15 +85,7 @@
 | Best Threshold 0.5901 | 0.590109 | 0.988846 | 0.900069 | 0.459459 | 0.809524 | 0.586207 | 0.985565 | 0.701188 | 0.605076 | 0.190476 | 6332 | 60 | 12 | 51 |
 
 
-
-<br>
-
----
-
 ## 대시보드 화면 구성
-
-<br>
-
 
 | ![첫 화면](https://github.com/user-attachments/assets/94b6f60f-f015-4b88-8ff5-5e18ffc6ed1a) | ![학교 선택](https://github.com/user-attachments/assets/d4d59846-9e5f-4e28-835d-5d2acd202ecb) | ![해당 학교 분석](https://github.com/user-attachments/assets/b819dadd-a016-4a53-b6f3-8ed2f860bcd5)|
 |:---:|:---:|:---:|
@@ -135,10 +95,6 @@
 | ![통폐합 시뮬레이션](https://github.com/user-attachments/assets/22a62cae-dd53-4ddf-8eff-7acf36661049) | ![통합운영 시뮬레이션](https://github.com/user-attachments/assets/57cf64b6-19ed-4cc6-a797-c22879f4430b) | ![유지 시뮬레이션](https://github.com/user-attachments/assets/f9790b32-d9c4-4de4-a143-3e67b1916b5b) |
 |:---:|:---:|:---:|
 | **통폐합 시뮬레이션** | **통합운영 시뮬레이션** | **유지 시뮬레이션** |
-
-<br>
-
----
 
 ## 기술 스택
 
@@ -151,10 +107,6 @@
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Dash](https://img.shields.io/badge/Dash-008DE4?style=for-the-badge&logo=plotly&logoColor=white)
 ![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white)
-
-<br>
-
----
 
 ## 파일 구조
 
@@ -172,10 +124,3 @@
 ├── Procfile
 └── requirements.txt
 ```
-
-<br>
-
-
-
-
-
