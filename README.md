@@ -7,7 +7,8 @@
 # 🏫 소규모 학교 위기 예측 및 시뮬레이션
 
 [제8회 교육 공공데이터 AI 활용대회](https://www.2026edudataaicontest.com/) 출품작</br>
-> 🏅 [Open Badge 인증서 확인](https://wallet-kr.openbadge.net/credential/view/dfca3806-9482-868e-9f59-01a0471e04d5)
+> 🏅 [Open Badge 인증서 확인](https://walletapi-kr.openbadge.net/api/public-credentials/share/dfca3806-9482-868e-9f59-01a0471e04d5)
+
 
 
 데이터 전처리, 모델 학습 등 보다 상세한 과정은 [자료(PDF)](소규모학교위기예측및시뮬레이션.pdf)를 참고해 주세요.
